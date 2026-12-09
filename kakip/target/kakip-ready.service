@@ -1,0 +1,11 @@
+[Unit]
+Description=Kakip: 起動後に DRP-AI で 1 回推論して Jetson に READY を送る（電力測定用）
+After=network.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+ExecStart=/usr/bin/python3 /home/ubuntu/bear/kakip_ready.py
+
+[Install]
+WantedBy=multi-user.target

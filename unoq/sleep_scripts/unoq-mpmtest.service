@@ -1,0 +1,10 @@
+[Unit]
+Description=UNO Q low-power test (runs only when kernel cmdline has unoqtest=)
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/bin/bash /home/arduino/unoq_mpmtest.sh
+
+[Install]
+WantedBy=multi-user.target

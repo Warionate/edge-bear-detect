@@ -1,0 +1,11 @@
+[Unit]
+Description=UNO Q: 起動後に CPU で 1 回推論して Jetson に READY を送る（電力測定用）
+After=network.target
+
+[Service]
+Type=oneshot
+User=arduino
+ExecStart=/home/arduino/bear-venv/bin/python /home/arduino/bear/unoq_ready.py
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,37 @@
+# 実験結果・生ログ・大容量データ
+results/
+*/results/
+data/seqs/*.jpg
+data/seqs640/
+data/models/
+data/models_dl/
+data/snapshot-japan/
+data/snapshot-usa/
+data/idaho/
+data/nacti/
+data/oregon/
+data/seattleish/
+data/wcs/
+*.zip
+*.tar.xz
+*.tflite
+
+# カーネルモジュール・Zephyr ビルド生成物
+*.ko
+*.o
+*.mod
+*.mod.c
+*.mod.o
+.*.cmd
+modules.order
+Module.symvers
+build*/
+*/build*/
+*/*/build*/
+
+# Python 仮想環境・キャッシュ・エディタ設定
+venv*/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
